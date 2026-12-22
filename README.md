@@ -8,7 +8,7 @@ Bounty: https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excus
 
 A tiny deterministic Python program that writes a single one-line excuse for wearing pajamas all day to `entry.txt`.
 
-> I meant to change after breakfast, but I sat down for five minutes and the couch unionized with my pajamas, so leaving would be crossing a picket line.
+> I was going to change at noon, but my pajamas filed for custody of the couch, and the judge showed up in pajamas too, so we settled out of court.
 
 ## Run
 

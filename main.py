@@ -5,8 +5,8 @@ import os
 from pathlib import Path
 
 EXCUSE = (
-    "I meant to change after breakfast, but I sat down for five minutes and "
-    "the couch unionized with my pajamas, so leaving would be crossing a picket line."
+    "I was going to change at noon, but my pajamas filed for custody of the couch, "
+    "and the judge showed up in pajamas too, so we settled out of court."
 )
 
 
